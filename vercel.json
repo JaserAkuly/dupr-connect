@@ -1,0 +1,39 @@
+{
+  "git": {
+    "deploymentEnabled": {
+      "main": true,
+      "develop": true
+    }
+  },
+  "env": {
+    "NEXT_PUBLIC_SUPABASE_URL": "https://abbbitetzcbfpixfznfs.supabase.co",
+    "NEXT_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFiYmJpdGV0emNiZnBpeGZ6bmZzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTcwMzcyNDksImV4cCI6MjA3MjYxMzI0OX0.gtCom8N9wUUxUVJMvpoJMrXMrNCPK4WbvDIqlMUNwiw",
+    "DUPR_CLIENT_KEY": "test-ck-3728fe83-be11-4e94-f996-4749c16445cf",
+    "DUPR_CLIENT_SECRET": "test-cs-2b45e81219694a55f95aa62c34f04969",
+    "DUPR_BASE_URL": "https://uat.mydupr.com/api"
+  },
+  "build": {
+    "env": {
+      "NODE_ENV": "production"
+    }
+  },
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-XSS-Protection",
+          "value": "1; mode=block"
+        }
+      ]
+    }
+  ]
+}
